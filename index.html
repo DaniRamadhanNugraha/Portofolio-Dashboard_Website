@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard Admin | Portofolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #f1f5f9;
+            color: #0f172a;
+            display: flex;
+            min-height: 100vh;
+        }
+
+        /* SIDEBAR */
+        aside {
+            width: 240px;
+            background: #020617;
+            color: #e5e7eb;
+            padding: 30px 20px;
+        }
+
+        aside h2 {
+            margin-bottom: 40px;
+            font-size: 1.3rem;
+        }
+
+        aside a {
+            display: block;
+            color: #cbd5f5;
+            text-decoration: none;
+            margin-bottom: 15px;
+            font-weight: 500;
+        }
+
+        aside a:hover {
+            color: white;
+        }
+
+        /* MAIN */
+        main {
+            flex: 1;
+            padding: 30px;
+        }
+
+        header {
+            margin-bottom: 30px;
+        }
+
+        header h1 {
+            font-size: 1.8rem;
+            margin-bottom: 5px;
+        }
+
+        header p {
+            color: #64748b;
+        }
+
+        /* STATS */
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .stat-card {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+        }
+
+        .stat-card h3 {
+            font-size: 0.9rem;
+            color: #64748b;
+            margin-bottom: 8px;
+        }
+
+        .stat-card strong {
+            font-size: 1.8rem;
+            color: #2563eb;
+        }
+
+        /* TABLE */
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+            margin-bottom: 30px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        table th,
+        table td {
+            text-align: left;
+            padding: 12px;
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        table th {
+            background: #f8fafc;
+        }
+
+        /* CHART */
+        .chart {
+            display: flex;
+            align-items: flex-end;
+            gap: 12px;
+            height: 180px;
+            margin-top: 20px;
+        }
+
+        .bar {
+            width: 40px;
+            background: #2563eb;
+            border-radius: 6px 6px 0 0;
+        }
+
+        footer {
+            text-align: center;
+            font-size: 0.85rem;
+            color: #64748b;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+    <aside>
+        <h2>AdminPanel</h2>
+        <a href="#">Dashboard</a>
+        <a href="#">Data</a>
+        <a href="#">Laporan</a>
+        <a href="#">Pengaturan</a>
+    </aside>
+
+    <!-- MAIN -->
+    <main>
+
+        <header>
+            <h1>Dashboard</h1>
+            <p>Ringkasan data sistem</p>
+        </header>
+
+        <!-- STATISTIK -->
+        <div class="stats">
+            <div class="stat-card">
+                <h3>Total Pengguna</h3>
+                <strong>1.245</strong>
+            </div>
+            <div class="stat-card">
+                <h3>Event Aktif</h3>
+                <strong>12</strong>
+            </div>
+            <div class="stat-card">
+                <h3>Pendaftaran</h3>
+                <strong>328</strong>
+            </div>
+            <div class="stat-card">
+                <h3>Pendapatan</h3>
+                <strong>Rp 4.500K</strong>
+            </div>
+        </div>
+
+        <!-- TABLE -->
+        <div class="card">
+            <h3>Data Terbaru</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nama</th>
+                        <th>Status</th>
+                        <th>Tanggal</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Ahmad</td>
+                        <td>Aktif</td>
+                        <td>01 Jan 2026</td>
+                    </tr>
+                    <tr>
+                        <td>Siti</td>
+                        <td>Pending</td>
+                        <td>02 Jan 2026</td>
+                    </tr>
+                    <tr>
+                        <td>Budi</td>
+                        <td>Selesai</td>
+                        <td>03 Jan 2026</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- CHART -->
+        <div class="card">
+            <h3>Statistik Mingguan</h3>
+            <div class="chart">
+                <div class="bar" style="height: 60%"></div>
+                <div class="bar" style="height: 80%"></div>
+                <div class="bar" style="height: 45%"></div>
+                <div class="bar" style="height: 90%"></div>
+                <div class="bar" style="height: 70%"></div>
+            </div>
+        </div>
+
+        <footer>
+            © 2026 Dashboard Portofolio — Dani
+        </footer>
+
+    </main>
+
+</body>
+
+</html>
